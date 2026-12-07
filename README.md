@@ -9,7 +9,7 @@ Desenvolvimento web com JavaScript, Node.js e SQL · Interesse em segurança de 
 
 ## Sobre mim
 
-Gosto de transformar tarefas que se perdem entre planilhas, mensagens e abas em aplicações que alguém consiga usar no dia a dia. No meu portfólio, isso já virou um organizador de coleções, um clube de cinema e um painel para gestão de loja.
+Gosto de transformar tarefas que se perdem entre planilhas, mensagens e abas em aplicações que alguém consiga usar no dia a dia. Meu principal projeto é o Memomi Hub, um painel para gestão de pequenas lojas. O Colector e o Tape Club exploram outros problemas de organização e integração.
 
 Minha experiência com atendimento na saúde me ensinou a ouvir, explicar próximos passos com clareza e prestar atenção aos detalhes. No código, essa curiosidade aparece quando penso em como recuperar uma conta, preservar um banco de dados ou lidar com uma integração indisponível.
 
@@ -24,11 +24,18 @@ Busco **estágio ou uma vaga júnior em desenvolvimento de software e TI**, com 
 
 ## Projetos em destaque
 
+### Projeto principal — Memomi Hub
+
+O **Memomi Hub** é um painel para pequenas lojas que precisam reunir catálogo, vendas, estoque e finanças. A regra central é manter venda e estoque consistentes: o backend consulta o preço no catálogo e grava a venda e a movimentação em uma transação SQLite. O painel funciona localmente, com sincronização opcional da Nuvemshop e um assistente interno em Python que consulta dados registrados.
+
+[Ver repositório](https://github.com/mirialaispires/memomi-hub) · [Como executar](https://github.com/mirialaispires/memomi-hub#requisitos-e-instala%C3%A7%C3%A3o) · [Documentação técnica](https://github.com/mirialaispires/memomi-hub/blob/main/backend/README.md) · [Case de produto](https://github.com/mirialaispires/memomi-hub/blob/main/docs/case-de-produto.md)
+
+### Outros projetos
+
 | Projeto | O que explorar |
 | --- | --- |
 | [**Colector**](https://github.com/mirialaispires/colector) | Organizador de photocards e compras coletivas. Explore a diferença entre uso local e sincronizado, a autenticação e as rotinas de backup e restauração do SQLite. |
 | [**Tape Club**](https://github.com/mirialaispires/tape-club) | Catálogo de cinema com sessões, avaliações e recomendações. Veja como o backend Node.js conversa com um serviço REST em Python e como os critérios do TMDB influenciam os resultados. |
-| [**Memomi Hub**](https://github.com/mirialaispires/memomi-hub) | Painel de gestão de loja com estoque, vendas e integração opcional à Nuvemshop. Explore as rotas Express, os testes de integração e o classificador de intenções em Python. |
 
 ## English
 
