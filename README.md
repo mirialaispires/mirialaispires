@@ -1,42 +1,52 @@
-![Miria Lais Pires · Portfólio de desenvolvimento de software](docs/banner.png)
+![Miria Lais Pires — portfólio de desenvolvimento de software](docs/portfolio/masthead.svg)
 
-# Miria Lais Pires
+Estudo **Análise e Desenvolvimento de Sistemas na UNINOVE** e trabalho em projetos de desenvolvimento web que transformam processos, dados e integrações em aplicações úteis no dia a dia.
 
-**Estudante de Análise e Desenvolvimento de Sistemas na UNINOVE**  
-Desenvolvimento web com JavaScript, Node.js e SQL · Interesse em segurança de aplicações
+Minha experiência em atendimento na área da saúde me ajuda a identificar necessidades, organizar fluxos e pensar com atenção na experiência do usuário.
 
-[LinkedIn](https://www.linkedin.com/in/mirialaispires/) · [English summary](#english)
+**Busco estágio ou oportunidade júnior em desenvolvimento de software e TI.** Tenho interesse em backend, bancos de dados e segurança de aplicações.
 
-## Sobre mim
+[LinkedIn](https://www.linkedin.com/in/mirialaispires/) · [Projetos selecionados](#projetos-selecionados) · [English summary](#english)
 
-Gosto de transformar tarefas que se perdem entre planilhas, mensagens e abas em aplicações que alguém consiga usar no dia a dia. Meu principal projeto é o Memomi Hub, um painel para gestão de pequenas lojas. O Colector e o Tape Club exploram outros problemas de organização e integração.
+## Projetos selecionados
 
-Minha experiência com atendimento na saúde me ensinou a ouvir, explicar próximos passos com clareza e prestar atenção aos detalhes. No código, essa curiosidade aparece quando penso em como recuperar uma conta, preservar um banco de dados ou lidar com uma integração indisponível.
+[![Memomi Hub — gestão comercial e integração de loja](docs/portfolio/memomi.svg)](https://github.com/mirialaispires/memomi-hub)
 
-Busco **estágio ou uma vaga júnior em desenvolvimento de software e TI**, com interesse em cibersegurança, especialmente na segurança de aplicações web.
+**Memomi Hub** — sistema criado a partir das necessidades de uma pequena loja, reunindo catálogo, vendas, estoque e finanças.
 
-## Tecnologias
+O projeto explora a integração com a API da Nuvemshop, a consistência entre vendas e estoque com transações SQLite, sessões autenticadas e um assistente em Python que classifica intenções por regras.
 
-![Ícones de código, dados, integrações e testes](docs/tecnologias.svg)
+[Repositório](https://github.com/mirialaispires/memomi-hub) · [Case de produto](https://github.com/mirialaispires/memomi-hub/blob/main/docs/case-de-produto.md) · [Testes da API](https://github.com/mirialaispires/memomi-hub/blob/main/backend/test/assistant.test.js)
 
-- **Uso nos projetos:** JavaScript, HTML, CSS, Node.js, Express, SQL e SQLite. Em Python, trabalho com serviços REST e classificação de intenções por regras. Uso Git, npm, node:test e unittest no desenvolvimento e nos testes.
-- **Estudo e aprofundo:** fundamentos de segurança de aplicações web e desenvolvimento seguro. Já tive contato prático com autenticação, sessões e recuperação de senha em projetos do portfólio.
+[![Colector — organização de coleções pessoais e compras coletivas](docs/portfolio/colector.svg)](https://github.com/mirialaispires/colector)
 
-## Projetos em destaque
+**Colector** — organizador de coleções de photocards, listas de desejos e compras coletivas, com modo local e sincronização entre dispositivos.
 
-### Projeto principal — Memomi Hub
+O projeto explora persistência de dados por usuário, autenticação, recuperação de senha e rotinas de backup verificável e restauração em ambiente separado.
 
-O **Memomi Hub** é um painel para pequenas lojas que precisam reunir catálogo, vendas, estoque e finanças. A regra central é manter venda e estoque consistentes: o backend consulta o preço no catálogo e grava a venda e a movimentação em uma transação SQLite. O painel funciona localmente, com sincronização opcional da Nuvemshop e um assistente interno em Python que consulta dados registrados.
+[Repositório](https://github.com/mirialaispires/colector) · [Cliente de sincronização](https://github.com/mirialaispires/colector/blob/main/js/api.js) · [Testes de backup](https://github.com/mirialaispires/colector/blob/main/test/backup.test.js)
 
-[Ver repositório](https://github.com/mirialaispires/memomi-hub) · [Como executar](https://github.com/mirialaispires/memomi-hub#requisitos-e-instala%C3%A7%C3%A3o) · [Documentação técnica](https://github.com/mirialaispires/memomi-hub/blob/main/backend/README.md) · [Case de produto](https://github.com/mirialaispires/memomi-hub/blob/main/docs/case-de-produto.md)
+[![Tape Club — catálogo de cinema, sessões e recomendações](docs/portfolio/tape.svg)](https://github.com/mirialaispires/tape-club)
 
-### Outros projetos
+**Tape Club** — catálogo privado de cinema com avaliações, sessões e recomendações a partir de filtros em português.
 
-| Projeto | O que explorar |
-| --- | --- |
-| [**Colector**](https://github.com/mirialaispires/colector) | Organizador de photocards e compras coletivas. Explore a diferença entre uso local e sincronizado, a autenticação e as rotinas de backup e restauração do SQLite. |
-| [**Tape Club**](https://github.com/mirialaispires/tape-club) | Catálogo de cinema com sessões, avaliações e recomendações. Veja como o backend Node.js conversa com um serviço REST em Python e como os critérios do TMDB influenciam os resultados. |
+O backend Node.js integra um serviço REST em Python, que consulta a API do TMDB e ordena sugestões por critérios explícitos. O projeto possui modo de demonstração local.
+
+[Repositório](https://github.com/mirialaispires/tape-club) · [Serviço Python](https://github.com/mirialaispires/tape-club/blob/main/bot/server.py) · [Testes de integração](https://github.com/mirialaispires/tape-club/blob/main/test/chat.test.js)
+
+## Tecnologias e práticas
+
+| Área | Experiência nos projetos |
+| :--- | :--- |
+| **Frontend** | HTML, CSS e JavaScript |
+| **Backend e integrações** | Node.js, Express, Python (serviços REST e ferramentas por regras), APIs REST |
+| **Dados** | SQL, SQLite, IndexedDB e sincronização |
+| **Qualidade e segurança** | Git, testes com `node:test` e `unittest`, autenticação, sessões, CSRF e recuperação de senha |
+
+Atualmente aprofundo meus conhecimentos em Python, SQL e segurança de aplicações web.
 
 ## English
 
-I study Systems Analysis and Development at UNINOVE in Brazil. I build web applications with JavaScript, Node.js, and SQLite, and I use Python for small backend services and rule-based tools. I’m looking for an internship or a junior role in software development or IT, and I’m interested in web application security.
+I'm studying Systems Analysis and Development at UNINOVE, Brazil. My portfolio includes web applications focused on business management, personal collections, and cinema recommendations. I work with JavaScript, Node.js and SQLite, and use Python in rule-based tools and REST services. I'm looking for an internship or entry-level opportunity in software development or IT.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/mirialaispires/)
