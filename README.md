@@ -8,6 +8,14 @@ Estudo **Análise e Desenvolvimento de Sistemas na UNINOVE** e desenvolvo projet
 
 ## Projetos selecionados
 
+| Projeto | Problema resolvido | Evidência técnica |
+| --- | --- | --- |
+| [Memomi Hub](https://github.com/mirialaispires/memomi-hub) | Gestão comercial e integridade de vendas/estoque | [Transações e sincronização](https://github.com/mirialaispires/memomi-hub/blob/main/docs/case-de-produto.md) · [CI](https://github.com/mirialaispires/memomi-hub/actions) |
+| [Colector](https://github.com/mirialaispires/colector) | Organização de acervos e continuidade de dados | [Sincronização e recuperação](https://github.com/mirialaispires/colector/blob/main/docs/case-de-produto.md) · [CI](https://github.com/mirialaispires/colector/actions) |
+| [Tape Club](https://github.com/mirialaispires/tape-club) | Descoberta de filmes e avaliações em grupo | [Ranking e serviços integrados](https://github.com/mirialaispires/tape-club/blob/main/docs/case-de-produto.md) · [CI](https://github.com/mirialaispires/tape-club/actions) |
+
+Os cases mostram decisões implementadas, arquivos para inspeção, testes e limites — sem métricas fictícias de produção.
+
 ### [Memomi Hub](https://github.com/mirialaispires/memomi-hub)
 
 **Sistema de gestão comercial** criado a partir das necessidades de uma pequena loja, reunindo catálogo, vendas, estoque e finanças.
@@ -26,7 +34,7 @@ Estudo **Análise e Desenvolvimento de Sistemas na UNINOVE** e desenvolvo projet
 
 <a href="https://github.com/mirialaispires/colector/blob/main/docs/screenshots/inicio.png"><img src="https://github.com/mirialaispires/colector/blob/main/docs/screenshots/inicio.png?raw=true" width="600" alt="Captura da interface inicial do Colector com dados de demonstração"></a>
 
-[Cliente de sincronização](https://github.com/mirialaispires/colector/blob/main/js/api.js) · [Testes de backup](https://github.com/mirialaispires/colector/blob/main/test/backup.test.js)
+[Case de produto](https://github.com/mirialaispires/colector/blob/main/docs/case-de-produto.md) · [Cliente de sincronização](https://github.com/mirialaispires/colector/blob/main/js/api.js) · [Testes de backup](https://github.com/mirialaispires/colector/blob/main/test/backup.test.js)
 
 ### [Tape Club](https://github.com/mirialaispires/tape-club)
 
@@ -34,7 +42,7 @@ Estudo **Análise e Desenvolvimento de Sistemas na UNINOVE** e desenvolvo projet
 
 <a href="https://github.com/mirialaispires/tape-club/blob/main/docs/screenshots/inicio.webp"><img src="https://github.com/mirialaispires/tape-club/blob/main/docs/screenshots/inicio.webp?raw=true" width="600" alt="Captura da interface inicial do Tape Club com dados de demonstração"></a>
 
-[Serviço Python](https://github.com/mirialaispires/tape-club/blob/main/bot/server.py) · [Testes de integração](https://github.com/mirialaispires/tape-club/blob/main/test/chat.test.js)
+[Case de produto](https://github.com/mirialaispires/tape-club/blob/main/docs/case-de-produto.md) · [Serviço Python](https://github.com/mirialaispires/tape-club/blob/main/bot/server.py) · [Testes de integração](https://github.com/mirialaispires/tape-club/blob/main/test/chat.test.js)
 
 ## Tecnologias e práticas
 
@@ -42,6 +50,8 @@ Estudo **Análise e Desenvolvimento de Sistemas na UNINOVE** e desenvolvo projet
 - **Backend e integrações:** Node.js, Express, Python (serviços REST e ferramentas por regras) e APIs REST.
 - **Dados:** SQL, SQLite, IndexedDB e sincronização.
 - **Qualidade e segurança:** Git, testes com `node:test` e `unittest`, autenticação, sessões, CSRF e recuperação de senha.
+
+**Onde verificar:** os três projetos incluem documentação técnica, instruções de execução local, capturas reais com dados de exemplo e testes automatizados no GitHub Actions.
 
 Atualmente aprofundo meus conhecimentos em Python, SQL e segurança de aplicações web.
 
