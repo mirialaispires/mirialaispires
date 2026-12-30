@@ -4,6 +4,8 @@ Estudo **Análise e Desenvolvimento de Sistemas na UNINOVE** e desenvolvo projet
 
 **Busco estágio ou oportunidade júnior em desenvolvimento de software e TI**, com interesse em backend, bancos de dados e segurança de aplicações.
 
+**[Acessar portfólio interativo — experimente os projetos](https://mirialaispires-portfolio.vercel.app/)**
+
 [LinkedIn](https://www.linkedin.com/in/mirialaispires/) · [English summary](#english)
 
 ## Projetos selecionados
@@ -59,4 +61,4 @@ Atualmente aprofundo meus conhecimentos em Python, SQL e segurança de aplicaç�
 
 I'm studying Systems Analysis and Development at UNINOVE, Brazil. My portfolio includes web applications focused on business management, collections and cinema recommendations. I work with JavaScript, Node.js and SQLite, and use Python in rule-based tools and REST services. I'm looking for an internship or entry-level opportunity in software development or IT.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/mirialaispires/)
+[Explore my interactive portfolio](https://mirialaispires-portfolio.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/mirialaispires/)
