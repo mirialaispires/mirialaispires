@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="208" viewBox="0 0 1200 208" role="img" aria-labelledby="title desc">
+  <title id="title">Tape Club — cinema e recomendações</title>
+  <desc id="desc">Capa editorial em ameixa escura com formas inspiradas por película e bilhetes de cinema, sem reproduzir materiais de filmes.</desc>
+  <defs><clipPath id="frame"><rect width="1200" height="208" rx="15"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="208" fill="#342B34"/>
+    <rect x="790" width="410" height="208" fill="#513A47"/>
+    <path d="M790 0V208" stroke="#9C7481"/>
+    <path d="M790 104H1200M927 0V208M1064 0V208" stroke="#D6AD9E" stroke-opacity=".24"/>
+    <rect x="46" y="28" width="8" height="20" rx="4" fill="#D4A975"/>
+    <text x="67" y="43" fill="#D9BBAA" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" letter-spacing="1.8">SERVIÇOS E RECOMENDAÇÕES</text>
+    <text x="45" y="104" fill="#FAEEE0" font-family="Georgia, Times New Roman, serif" font-size="55" letter-spacing="-1">Tape Club</text>
+    <text x="48" y="145" fill="#E4CFC7" font-family="Arial, Helvetica, sans-serif" font-size="27">Catálogo, avaliações e sessões de cinema</text>
+    <text x="48" y="177" fill="#D7B9AA" font-family="Arial, Helvetica, sans-serif" font-size="17">Node.js  ·  Python  ·  SQLite  ·  TMDB</text>
+    <g transform="rotate(-9 986 104)">
+      <rect x="848" y="45" width="276" height="118" rx="11" fill="#241F26" stroke="#A78591" stroke-width="1.5"/>
+      <g fill="#BA9CA0">
+        <rect x="862" y="55" width="18" height="9" rx="2"/><rect x="897" y="55" width="18" height="9" rx="2"/><rect x="932" y="55" width="18" height="9" rx="2"/><rect x="967" y="55" width="18" height="9" rx="2"/><rect x="1002" y="55" width="18" height="9" rx="2"/><rect x="1037" y="55" width="18" height="9" rx="2"/><rect x="1072" y="55" width="18" height="9" rx="2"/><rect x="1100" y="55" width="13" height="9" rx="2"/>
+        <rect x="862" y="145" width="18" height="9" rx="2"/><rect x="897" y="145" width="18" height="9" rx="2"/><rect x="932" y="145" width="18" height="9" rx="2"/><rect x="967" y="145" width="18" height="9" rx="2"/><rect x="1002" y="145" width="18" height="9" rx="2"/><rect x="1037" y="145" width="18" height="9" rx="2"/><rect x="1072" y="145" width="18" height="9" rx="2"/><rect x="1100" y="145" width="13" height="9" rx="2"/>
+      </g>
+      <g fill="#B18A71"><rect x="865" y="75" width="74" height="58" rx="3"/><rect x="945" y="75" width="74" height="58" rx="3"/><rect x="1025" y="75" width="82" height="58" rx="3"/></g>
+      <g fill="#D4B692"><circle cx="901" cy="99" r="14"/><circle cx="982" cy="99" r="14"/><circle cx="1064" cy="99" r="14"/></g>
+      <path d="M865 126L901 102L939 128V133H865ZM945 126L982 102L1019 128V133H945ZM1025 126L1064 102L1107 128V133H1025Z" fill="#6D6266"/>
+    </g>
+    <circle cx="1104" cy="145" r="31" fill="#D8B27D" stroke="#513A47" stroke-width="4"/>
+    <path d="M1104 128L1109 139L1121 140L1112 148L1114 160L1104 154L1094 160L1096 148L1087 140L1099 139Z" fill="#4B3340"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="207" fill="none" rx="15" stroke="#745B6D"/>
+</svg>
