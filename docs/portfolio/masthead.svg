@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Miria Lais Pires — desenvolvimento de software</title>
+  <desc id="desc">Banner editorial em grafite, ameixa e creme, com uma marca geométrica que representa a conexão entre componentes de um sistema.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="#252129"/>
+    <rect x="888" width="312" height="300" fill="#483347"/>
+    <path d="M888 0V300" stroke="#8F7087" stroke-width="1"/>
+    <path d="M888 100H1200M888 200H1200M992 0V300M1096 0V300" stroke="#F4E7EC" stroke-opacity=".12" stroke-width="1"/>
+    <path d="M918 300V200Q918 184 934 184H1032Q1048 184 1048 168V0M1136 0V116Q1136 132 1120 132H1018Q1002 132 1002 148V300" fill="none" stroke="#DCC4D2" stroke-width="1.5" stroke-opacity=".45"/>
+    <circle cx="1044" cy="150" r="109" fill="none" stroke="#F4EDE6" stroke-width="1" stroke-opacity=".22"/>
+    <circle cx="1044" cy="150" r="86" fill="#563A54" stroke="#C9AFC1" stroke-width="1"/>
+    <path d="M994 184V116L1044 162L1094 116V184" fill="none" stroke="#F4ECE5" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="994" cy="116" r="6.5" fill="#C1CFB2"/>
+    <circle cx="1094" cy="116" r="6.5" fill="#C1CFB2"/>
+    <circle cx="1044" cy="162" r="8.5" fill="#E9C8D4" stroke="#563A54" stroke-width="3"/>
+    <rect x="48" y="44" width="42" height="4" rx="2" fill="#BFD0AC"/>
+    <text x="104" y="51" fill="#CCB8C8" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="17" letter-spacing="2.2">PORTFÓLIO DE DESENVOLVIMENTO</text>
+    <text x="48" y="147" fill="#F6EEE7" font-family="Georgia, Times New Roman, serif" font-size="78" font-weight="400" letter-spacing="-2">Miria Lais Pires.</text>
+    <text x="53" y="198" fill="#DFC9D6" font-family="Arial, Helvetica, sans-serif" font-size="31">Software, dados e integrações.</text>
+    <path d="M52 239H837" stroke="#765F73" stroke-width="1"/>
+    <text x="53" y="269" fill="#DCCFD7" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.5">ANÁLISE E DESENVOLVIMENTO DE SISTEMAS</text>
+  </g>
+</svg>
