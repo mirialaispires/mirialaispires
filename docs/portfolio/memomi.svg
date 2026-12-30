@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="208" viewBox="0 0 1200 208" role="img" aria-labelledby="title desc">
+  <title id="title">Memomi Hub — gestão de loja</title>
+  <desc id="desc">Capa editorial com diagrama conceitual conectando catálogo, venda e estoque.</desc>
+  <defs><clipPath id="frame"><rect width="1200" height="208" rx="15"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="208" fill="#F0E4E8"/>
+    <rect x="790" width="410" height="208" fill="#E1CAD7"/>
+    <path d="M790 0V208" stroke="#AB879B"/>
+    <path d="M790 104H1200M927 0V208M1064 0V208" stroke="#B695A7" stroke-opacity=".5"/>
+    <rect x="46" y="28" width="8" height="20" rx="4" fill="#64834F"/>
+    <text x="67" y="43" fill="#6A465A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" letter-spacing="1.8">PROJETO PRINCIPAL</text>
+    <text x="45" y="104" fill="#39263A" font-family="Georgia, Times New Roman, serif" font-size="55" letter-spacing="-1">Memomi Hub</text>
+    <text x="48" y="145" fill="#614153" font-family="Arial, Helvetica, sans-serif" font-size="27">Gestão comercial e integração de loja</text>
+    <text x="48" y="177" fill="#67495C" font-family="Arial, Helvetica, sans-serif" font-size="17">Node.js  ·  SQL  ·  Python  ·  API Nuvemshop</text>
+    <g stroke="#6A4059" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="831" y="65" width="92" height="77" rx="11" fill="#F7F0F3"/>
+      <path d="M851 84H902M851 96H902M851 108H892M851 120H878"/>
+      <path d="M926 104H949M942 97L949 104L942 111"/>
+      <rect x="952" y="57" width="90" height="94" rx="11" fill="#546E44" stroke="#546E44"/>
+      <path d="M978 100L991 113L1017 87" stroke="#F5F0E7" stroke-width="5"/>
+      <path d="M1045 104H1068M1061 97L1068 104L1061 111"/>
+      <rect x="1071" y="65" width="92" height="77" rx="11" fill="#F7F0F3"/>
+      <path d="M1090 89L1117 76L1144 89V120L1117 131L1090 120ZM1090 89L1117 101L1144 89M1117 101V131"/>
+    </g>
+    <text x="877" y="165" text-anchor="middle" fill="#66465C" font-family="Arial, Helvetica, sans-serif" font-size="14">Catálogo</text>
+    <text x="997" y="172" text-anchor="middle" fill="#425E35" font-family="Arial, Helvetica, sans-serif" font-size="14">Venda</text>
+    <text x="1117" y="165" text-anchor="middle" fill="#66465C" font-family="Arial, Helvetica, sans-serif" font-size="14">Estoque</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="207" fill="none" rx="15" stroke="#BFA7B4"/>
+</svg>
