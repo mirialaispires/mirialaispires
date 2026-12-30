@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="208" viewBox="0 0 1200 208" role="img" aria-labelledby="title desc">
+  <title id="title">Colector — organização de coleções</title>
+  <desc id="desc">Capa editorial em lilás acinzentado com cartões em camadas e estado de aquisição.</desc>
+  <defs><clipPath id="frame"><rect width="1200" height="208" rx="15"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="208" fill="#E8E0EB"/>
+    <rect x="790" width="410" height="208" fill="#D5C8DF"/>
+    <path d="M790 0V208" stroke="#AB97B6"/>
+    <path d="M790 104H1200M927 0V208M1064 0V208" stroke="#AA94B5" stroke-opacity=".42"/>
+    <rect x="46" y="28" width="8" height="20" rx="4" fill="#765C8F"/>
+    <text x="67" y="43" fill="#624B76" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" letter-spacing="1.8">PERSISTÊNCIA E SINCRONIZAÇÃO</text>
+    <text x="45" y="104" fill="#3B2C4B" font-family="Georgia, Times New Roman, serif" font-size="55" letter-spacing="-1">Colector</text>
+    <text x="48" y="145" fill="#59456B" font-family="Arial, Helvetica, sans-serif" font-size="27">Coleções pessoais e compras coletivas</text>
+    <text x="48" y="177" fill="#624A75" font-family="Arial, Helvetica, sans-serif" font-size="17">JavaScript  ·  Node.js  ·  SQLite  ·  Backup</text>
+    <g stroke="#765C8F" stroke-width="2" fill="none">
+      <rect x="872" y="53" width="107" height="129" rx="11" fill="#F7F1F7" transform="rotate(-11 925 117)"/>
+      <rect x="917" y="37" width="113" height="137" rx="11" fill="#E9D9E1" transform="rotate(6 973 106)"/>
+      <rect x="968" y="25" width="113" height="154" rx="11" fill="#F8F2F0" transform="rotate(13 1024 102)"/>
+    </g>
+    <g transform="rotate(13 1024 102)">
+      <rect x="980" y="39" width="89" height="99" rx="5" fill="#C4A6BF"/>
+      <circle cx="1024.5" cy="80" r="20" fill="#EFE2EA"/>
+      <path d="M987 129Q1015 95 1067 129V133H987Z" fill="#C8D0B9"/>
+      <rect x="988" y="149" width="61" height="5" rx="2.5" fill="#9C83A2"/>
+      <rect x="988" y="159" width="36" height="4" rx="2" fill="#C6AFC5"/>
+    </g>
+    <circle cx="1085" cy="151" r="27" fill="#5E7752" stroke="#F8F2F0" stroke-width="4"/>
+    <path d="M1074 151L1082 159L1097 142" stroke="#F8F2F0" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="207" fill="none" rx="15" stroke="#B2A0BF"/>
+</svg>
